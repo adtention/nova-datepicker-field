@@ -23,6 +23,7 @@
     "vue-loader": "^16.8.3"
   },
   "overrides": {
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "websocket-driver": "^0.8.0"
   }
 }
